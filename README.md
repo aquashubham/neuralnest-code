@@ -8,7 +8,8 @@ Runnable notebooks for every video: the explanations and code from the lesson, r
 
 ## Machine Learning From Scratch
 
-- [Accuracy, Precision, Recall, F1 Score Explained](machine-learning-from-scratch/accuracy-vs-precision-vs-recall-vs-f1.ipynb) · [Colab](https://colab.research.google.com/github/aquashubham/neuralnest-code/blob/main/machine-learning-from-scratch/accuracy-vs-precision-vs-recall-vs-f1.ipynb)
+- [Accuracy, Precision, Recall & F1 Score (Python & Scikit-Learn)](machine-learning-from-scratch/accuracy-vs-precision-vs-recall-vs-f1.ipynb) · [Colab](https://colab.research.google.com/github/aquashubham/neuralnest-code/blob/main/machine-learning-from-scratch/accuracy-vs-precision-vs-recall-vs-f1.ipynb)
+- [ROC Curve and AUC Explained Visually: ML Evaluation Metrics](machine-learning-from-scratch/roc-curve-and-auc-explained-visually.ipynb) · [Colab](https://colab.research.google.com/github/aquashubham/neuralnest-code/blob/main/machine-learning-from-scratch/roc-curve-and-auc-explained-visually.ipynb)
 - [Supervised vs Unsupervised vs Reinforcement Learning Explained](machine-learning-from-scratch/supervised-vs-unsupervised-vs-reinforcement-learning.ipynb) · [Colab](https://colab.research.google.com/github/aquashubham/neuralnest-code/blob/main/machine-learning-from-scratch/supervised-vs-unsupervised-vs-reinforcement-learning.ipynb)
 - [The Bias-Variance Trade-Off Explained Visually](machine-learning-from-scratch/the-bias-variance-trade-off-explained-visually.ipynb) · [Colab](https://colab.research.google.com/github/aquashubham/neuralnest-code/blob/main/machine-learning-from-scratch/the-bias-variance-trade-off-explained-visually.ipynb)
 - [Confusion Matrix Explained: Why 95% Accuracy Fails](machine-learning-from-scratch/the-confusion-matrix-explained-simply.ipynb) · [Colab](https://colab.research.google.com/github/aquashubham/neuralnest-code/blob/main/machine-learning-from-scratch/the-confusion-matrix-explained-simply.ipynb)
@@ -35,4 +36,5 @@ Runnable notebooks for every video: the explanations and code from the lesson, r
 ## SQL for Data & AI
 
 - [SQL JOINs Explained Visually: INNER vs LEFT JOIN](sql-for-data-ai/demo-sql-joins.ipynb) · [Colab](https://colab.research.google.com/github/aquashubham/neuralnest-code/blob/main/sql-for-data-ai/demo-sql-joins.ipynb)
+- [Why Your SQL JOIN Makes Rows Disappear](sql-for-data-ai/sql-joins-explained-visually-short.ipynb) · [Colab](https://colab.research.google.com/github/aquashubham/neuralnest-code/blob/main/sql-for-data-ai/sql-joins-explained-visually-short.ipynb)
 - [SQL JOINs Explained Visually](sql-for-data-ai/sql-joins-explained-visually.ipynb) · [Colab](https://colab.research.google.com/github/aquashubham/neuralnest-code/blob/main/sql-for-data-ai/sql-joins-explained-visually.ipynb)
