@@ -6,6 +6,10 @@ Runnable notebooks for every video: the explanations and code from the lesson, r
 
 - [Python Generators & yield: Huge Data, Tiny Memory](advanced-python/generators-and-yield-process-huge-data-with-tiny-memory.ipynb) · [Colab](https://colab.research.google.com/github/aquashubham/neuralnest-code/blob/main/advanced-python/generators-and-yield-process-huge-data-with-tiny-memory.ipynb)
 
+## Deep Learning Architectures
+
+- [Transformers and Attention Explained Visually](deep-learning-architectures/transformers-and-attention-explained-visually.ipynb) · [Colab](https://colab.research.google.com/github/aquashubham/neuralnest-code/blob/main/deep-learning-architectures/transformers-and-attention-explained-visually.ipynb)
+
 ## Machine Learning From Scratch
 
 - [Accuracy, Precision, Recall & F1 Score (Python & Scikit-Learn)](machine-learning-from-scratch/accuracy-vs-precision-vs-recall-vs-f1.ipynb) · [Colab](https://colab.research.google.com/github/aquashubham/neuralnest-code/blob/main/machine-learning-from-scratch/accuracy-vs-precision-vs-recall-vs-f1.ipynb)
