@@ -11,6 +11,10 @@ Runnable notebooks for every video: the explanations and code from the lesson, r
 - [Why Attention Can't Tell Dog Bites Man Apart](deep-learning-architectures/transformers-and-attention-explained-visually-short.ipynb) · [Colab](https://colab.research.google.com/github/aquashubham/neuralnest-code/blob/main/deep-learning-architectures/transformers-and-attention-explained-visually-short.ipynb)
 - [Transformers and Attention Explained Visually](deep-learning-architectures/transformers-and-attention-explained-visually.ipynb) · [Colab](https://colab.research.google.com/github/aquashubham/neuralnest-code/blob/main/deep-learning-architectures/transformers-and-attention-explained-visually.ipynb)
 
+## Generative AI & LLMs
+
+- [How ChatGPT Actually Works: Next Tokens to RAG](generative-ai-llms/how-chatgpt-actually-works-explained-simply.ipynb) · [Colab](https://colab.research.google.com/github/aquashubham/neuralnest-code/blob/main/generative-ai-llms/how-chatgpt-actually-works-explained-simply.ipynb)
+
 ## Machine Learning From Scratch
 
 - [Accuracy, Precision, Recall & F1 Score (Python & Scikit-Learn)](machine-learning-from-scratch/accuracy-vs-precision-vs-recall-vs-f1.ipynb) · [Colab](https://colab.research.google.com/github/aquashubham/neuralnest-code/blob/main/machine-learning-from-scratch/accuracy-vs-precision-vs-recall-vs-f1.ipynb)
