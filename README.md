@@ -15,6 +15,7 @@ Runnable notebooks for every video: the explanations and code from the lesson, r
 
 - [How AI Image Generators Work: Diffusion Models Explained #AI #StableDiffusion](generative-ai-llms/how-ai-image-generators-turn-noise-into-pictures-diffusion-m.ipynb) · [Colab](https://colab.research.google.com/github/aquashubham/neuralnest-code/blob/main/generative-ai-llms/how-ai-image-generators-turn-noise-into-pictures-diffusion-m.ipynb)
 - [How ChatGPT Actually Works: Next Tokens to RAG](generative-ai-llms/how-chatgpt-actually-works-explained-simply.ipynb) · [Colab](https://colab.research.google.com/github/aquashubham/neuralnest-code/blob/main/generative-ai-llms/how-chatgpt-actually-works-explained-simply.ipynb)
+- [Same AI, Much Better Results: Harness Engineering Explained](generative-ai-llms/what-is-harness-engineering-why-the-same-ai-model-gets-smart.ipynb) · [Colab](https://colab.research.google.com/github/aquashubham/neuralnest-code/blob/main/generative-ai-llms/what-is-harness-engineering-why-the-same-ai-model-gets-smart.ipynb)
 
 ## Machine Learning From Scratch
 
